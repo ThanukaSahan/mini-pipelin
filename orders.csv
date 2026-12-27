@@ -1,0 +1,12 @@
+order_id,customer,product,price,order_date
+1001,Asha Perera,Keyboard,2500,2026-12-01
+1002,Ravi Silva,Mouse,1200,12/02/2026
+1003,Nimal Fernando,Monitor,45000,2026-12-02
+1003,Nimal Fernando,Monitor,45000,2026-12-02
+1004,Kamal Jayasuriya,,800,2026-12-03
+1005,Dilani Rathnayake,Headphones,-3000,2026-12-03
+1006,Sahan Wijesinghe,USB Cable,350,03-12-2026
+1007,Ishara Mendis,Laptop Stand,4200,2026-12-04
+1008,Tharindu Gunasekara,Webcam,6800,2026-12-05
+1009,Malki Perera,Desk Lamp,1900,2026-12-05
+1010,Chamara Dias,SSD 1TB,12500,2026-12-06
